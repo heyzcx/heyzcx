@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>滑移中的斯凯岛</b> · 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images) · 20261129</sub>
+  <br/><sub><b>帝企鹅的家园</b> · 帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library) · 20261130</sub>
 </div>
 <!-- BING_END -->
 
