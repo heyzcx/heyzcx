@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>冬日的静谧雪境</b> · 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock) · 20261206</sub>
+  <br/><sub><b>北极光之舞</b> · 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images) · 20261207</sub>
 </div>
 <!-- BING_END -->
 
