@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>历史的金色光芒</b> · 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images) · 20261208</sub>
+  <br/><sub><b>荒野的呼吸</b> · 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library) · 20261209</sub>
 </div>
 <!-- BING_END -->
 
