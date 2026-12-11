@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>荒野的呼吸</b> · 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library) · 20261209</sub>
+  <br/><sub><b>礼赞大自然的巨人</b> · 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images) · 20261210</sub>
 </div>
 <!-- BING_END -->
 
