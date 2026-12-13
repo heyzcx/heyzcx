@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>礼赞节日宠儿</b> · 一品红植株 (© egiadone/Getty Images) · 20261211</sub>
+  <br/><sub><b>身形虽小，强健坚韧</b> · 夕阳下的冰岛马 (© Jude Limage/Getty Images) · 20261212</sub>
 </div>
 <!-- BING_END -->
 
