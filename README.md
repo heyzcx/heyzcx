@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>身形虽小，强健坚韧</b> · 夕阳下的冰岛马 (© Jude Limage/Getty Images) · 20261212</sub>
+  <br/><sub><b>观鸟爱好者，集合！</b> · 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures) · 20261213</sub>
 </div>
 <!-- BING_END -->
 
