@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>白雪与山辉</b> · 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy) · 20261215</sub>
+  <br/><sub><b>沿途皆是风景</b> · 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus) · 20261216</sub>
 </div>
 <!-- BING_END -->
 
