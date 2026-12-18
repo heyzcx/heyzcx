@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>沿途皆是风景</b> · 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus) · 20261216</sub>
+  <br/><sub><b>灵感闪耀的光芒</b> · 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images) · 20261217</sub>
 </div>
 <!-- BING_END -->
 
