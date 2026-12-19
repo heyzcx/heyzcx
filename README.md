@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>灵感闪耀的光芒</b> · 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images) · 20261217</sub>
+  <br/><sub><b>黑白相映的冬天</b> · 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden) · 20261218</sub>
 </div>
 <!-- BING_END -->
 
