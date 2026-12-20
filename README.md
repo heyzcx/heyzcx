@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>黑白相映的冬天</b> · 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden) · 20261218</sub>
+  <br/><sub><b>温暖极夜</b> · 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock) · 20261219</sub>
 </div>
 <!-- BING_END -->
 
