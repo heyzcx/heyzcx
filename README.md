@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>温暖极夜</b> · 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock) · 20261219</sub>
+  <br/><sub><b>班夫的美景</b> · 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images) · 20261220</sub>
 </div>
 <!-- BING_END -->
 
