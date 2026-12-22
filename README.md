@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>班夫的美景</b> · 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images) · 20261220</sub>
+  <br/><sub><b>最长之夜的金色光芒</b> · 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images) · 20261221</sub>
 </div>
 <!-- BING_END -->
 
