@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>最长之夜的金色光芒</b> · 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images) · 20261221</sub>
+  <br/><sub><b>披上璀璨灯饰</b> · 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images) · 20261222</sub>
 </div>
 <!-- BING_END -->
 
