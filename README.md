@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>圣诞节前夜</b> · 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images) · 20261223</sub>
+  <br/><sub><b>节日快乐！</b> · 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) · 20261224</sub>
 </div>
 <!-- BING_END -->
 
