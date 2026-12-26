@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>节日快乐！</b> · 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) · 20261224</sub>
+  <br/><sub><b>去户外透透气</b> · 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images) · 20261225</sub>
 </div>
 <!-- BING_END -->
 
