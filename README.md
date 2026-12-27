@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>去户外透透气</b> · 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images) · 20261225</sub>
+  <br/><sub><b>冰山诞生的地方</b> · 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images) · 20261226</sub>
 </div>
 <!-- BING_END -->
 
