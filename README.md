@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>砂岩上的雕刻</b> · 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) · 20261227</sub>
+  <br/><sub><b>初尝巧克力山</b> · 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) · 20261228</sub>
 </div>
 <!-- BING_END -->
 
