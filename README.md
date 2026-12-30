@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>初尝巧克力山</b> · 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) · 20261228</sub>
+  <br/><sub><b>云端堡垒</b> · 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) · 20261229</sub>
 </div>
 <!-- BING_END -->
 
