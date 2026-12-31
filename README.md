@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>云端堡垒</b> · 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) · 20261229</sub>
+  <br/><sub><b>再见，2026！</b> · 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images) · 20261230</sub>
 </div>
 <!-- BING_END -->
 
