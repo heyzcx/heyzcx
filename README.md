@@ -23,7 +23,7 @@ ZHOU
 <!-- BING_START -->
 <div align="center">
   <img src="assets/bing-daily.jpg" alt="Bing daily image" width="100%"/>
-  <br/><sub><b>再见，2026！</b> · 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images) · 20261230</sub>
+  <br/><sub><b>新年小憩</b> · 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus) · 20261231</sub>
 </div>
 <!-- BING_END -->
 
